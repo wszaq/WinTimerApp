@@ -46,3 +46,13 @@ none
 - [x] Move the countdown rules from the window into `ShutdownTimer`. The window and the tray use it directly.
 - [x] Fix the false "Windows will stay on" message when **Cancel timer** is selected in a tray menu that was open at expiry.
 - [ ] Run the tests on Windows. They passed under Wine 9 on Linux only.
+
+# Tray controls
+
+2026-12-21
+
+From the approved design in `docs/superpowers/specs/2026-07-25-windows-timer-app-design.md`.
+
+- [x] Start, pause and resume the timer from the tray menu.
+- [x] Start a preset duration from the tray menu.
+- [ ] Try the tray menu on Windows by hand.

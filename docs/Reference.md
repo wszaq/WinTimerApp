@@ -16,7 +16,8 @@ The automated tests use a substitute shutdown action. They can check expiration 
 1. Launch the executable and select **15 min**. Start the timer and check that the remaining time decreases.
 2. Pause the timer for a few seconds. Check that the display holds its value. Resume the timer.
 3. Minimize the window. Open it again from the tray icon and check that the countdown still runs.
-4. Select **Cancel timer**. Check that the state returns to **Ready** with 15 minutes selected. Close the window.
+4. Right-click the tray icon. Select **Pause timer**, then **Resume timer**, and check the state in the window.
+5. Select **Cancel timer**. Check that the state returns to **Ready** with 15 minutes selected. Close the window.
 
 ## Publish a standalone executable
 

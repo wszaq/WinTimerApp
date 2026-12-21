@@ -39,7 +39,7 @@ To make a standalone executable or an installer, see [Build, test, and package](
 
 1. Choose a duration and select **Start shutdown timer**. The app shows the planned shutdown time.
 2. Select **Pause timer** to stop the countdown. Select **Resume timer** to continue from the remaining time.
-3. Minimize the window to keep the timer running in the system tray. Double-click the tray icon to open it again.
+3. Minimize the window to keep the timer running in the system tray. Double-click the tray icon to open it again. Right-click it to start, pause, resume, or cancel the timer.
 4. Select **Cancel timer** or close the app to cancel. If the countdown reaches zero, the app requests an immediate Windows shutdown.
 
 Save your work before the countdown ends. At zero, the app requests a Windows shutdown without another prompt from the timer.
