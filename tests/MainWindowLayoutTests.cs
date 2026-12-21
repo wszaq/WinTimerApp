@@ -11,7 +11,7 @@ public class MainWindowLayoutTests
     [Fact]
     public void TimerActionsFitInWindow() => MainWindowTests.OnUiThread(() =>
     {
-        var window = new MainWindow(new TimerEngine(3600), () => { });
+        var window = new MainWindow(new ShutdownTimer(() => { }));
         window.Show();
         void CheckLayout()
         {

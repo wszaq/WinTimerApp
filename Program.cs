@@ -11,8 +11,9 @@ internal static class Program
     private static void Main()
     {
         var app = new Application();
-        var window = new MainWindow(new TimerEngine(3600), ShutDown);
-        using var tray = new TrayController(window);
+        var timer = new ShutdownTimer(ShutDown);
+        var window = new MainWindow(timer);
+        using var tray = new TrayController(window, timer);
         app.Run(window);
     }
 

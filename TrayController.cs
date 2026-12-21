@@ -11,11 +11,11 @@ internal sealed class TrayController : IDisposable
     private readonly NotifyIcon icon;
     private readonly Icon? appIcon;
 
-    public TrayController(MainWindow window)
+    public TrayController(MainWindow window, ShutdownTimer timer)
     {
         menu.Items.Add("Open timer", null, (_, _) => window.RestoreWindow());
-        var cancel = menu.Items.Add("Cancel timer", null, (_, _) => window.CancelCountdown());
-        menu.Opening += (_, _) => cancel.Enabled = window.CanCancel;
+        var cancel = menu.Items.Add("Cancel timer", null, (_, _) => timer.Cancel());
+        menu.Opening += (_, _) => cancel.Enabled = timer.CanCancel;
         menu.Items.Add("Exit", null, (_, _) => window.Close());
 
         appIcon = Icon.ExtractAssociatedIcon(Environment.ProcessPath!);
