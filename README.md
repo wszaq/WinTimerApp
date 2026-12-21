@@ -14,7 +14,7 @@ The app keeps the countdown in memory. Closing the app cancels the countdown.
 
 ### Download the app
 
-1. Select **[Download WindowsTimerApp.exe for Windows x64](https://github.com/wszaq/WinTimerApp/releases/latest/download/WindowsTimerApp.exe)**. Release notes for v1.0.0 are at [GitHub releases](https://github.com/wszaq/WinTimerApp/releases/tag/v1.0.0).
+1. Select **[Download WindowsTimerApp.exe for Windows x64](https://github.com/wszaq/WinTimerApp/releases/latest/download/WindowsTimerApp.exe)**. Release notes for v1.1.0 are at [GitHub releases](https://github.com/wszaq/WinTimerApp/releases/tag/v1.1.0).
 2. Open the downloaded file. It includes the .NET runtime and runs without installation.
 3. To check the file, follow the SHA-256 steps in the [user guide](docs/Getting-started.md).
 
@@ -60,7 +60,7 @@ Save your work before the countdown ends. At zero, the app requests a Windows sh
 
 ## Status
 
-Version 1.0.0 is the latest public release. It includes the Windows x64 executable. The automated tests use a substitute shutdown action, so they do not shut down the test PC.
+Version 1.1.0 is the latest public release. It includes the Windows x64 executable. The automated tests use a substitute shutdown action, so they do not shut down the test PC.
 
 The project accepts bug reports and proposed changes. See [CONTRIBUTING.md](CONTRIBUTING.md) and [SECURITY.md](SECURITY.md).
 

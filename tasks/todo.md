@@ -56,3 +56,11 @@ From the approved design in `docs/superpowers/specs/2026-07-25-windows-timer-app
 - [x] Start, pause and resume the timer from the tray menu.
 - [x] Start a preset duration from the tray menu.
 - [ ] Try the tray menu on Windows by hand.
+
+# GitHub release v1.1.0
+
+2026-12-21
+
+- [x] Set the version to 1.1.0 in the project and the installer script.
+- [x] Build the Windows x64 executable on Linux with Microsoft's .NET 8 SDK. All 23 tests passed under Wine 9.
+- [ ] Open the released executable on a Windows PC.
