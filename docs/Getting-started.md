@@ -22,4 +22,11 @@ At zero, the app requests a Windows shutdown without another prompt from the tim
 
 ## Use the system tray
 
-Minimize the window to keep the timer running in the system tray. Double-click the tray icon to open the window again. You can also right-click the icon and select **Open timer**, **Cancel timer**, or **Exit**. Closing the app cancels the countdown.
+Minimize the window to keep the timer running in the system tray. Double-click the tray icon to open the window again. You can also right-click the icon to control the timer without the window:
+
+- **Start shutdown timer** uses the duration in the window. During a countdown, this item is **Pause timer** or **Resume timer**.
+- **Start for** sets a preset duration and starts the countdown at once.
+- **Cancel timer** stops the countdown.
+- **Open timer** opens the window. **Exit** closes the app.
+
+Closing the app cancels the countdown.

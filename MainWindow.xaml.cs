@@ -29,11 +29,15 @@ public partial class MainWindow : Window
     {
         pulse.IsEnabled = timer.State == TimerState.Running;
         if (timer.Outcome == TimerOutcome.ShutdownFailed) RestoreWindow();
+        // The tray can choose a duration too.
+        if (timer.HasValidDuration && EnteredMinutes != timer.Minutes) SetMinutes(timer.Minutes);
         Render();
     }
 
-    private void MinutesChanged(object sender, TextChangedEventArgs e) =>
-        timer.SetMinutes(int.TryParse(Minutes.Text, NumberStyles.None, CultureInfo.CurrentCulture, out int value) ? value : null);
+    private int? EnteredMinutes =>
+        int.TryParse(Minutes.Text, NumberStyles.None, CultureInfo.CurrentCulture, out int value) ? value : null;
+
+    private void MinutesChanged(object sender, TextChangedEventArgs e) => timer.SetMinutes(EnteredMinutes);
 
     private void PresetClick(object sender, RoutedEventArgs e) =>
         SetMinutes(int.Parse((string)((Button)sender).Tag, CultureInfo.InvariantCulture));
