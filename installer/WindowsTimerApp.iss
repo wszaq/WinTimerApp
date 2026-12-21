@@ -1,6 +1,6 @@
 [Setup]
 AppName=Windows Timer App
-AppVersion=1.0
+AppVersion=1.1.0
 DefaultDirName={autopf}\Windows Timer App
 DefaultGroupName=Windows Timer App
 UninstallDisplayIcon={app}\WindowsTimerApp.exe
