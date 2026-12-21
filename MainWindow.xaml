@@ -109,7 +109,7 @@
                 <DockPanel Margin="0,12,0,0">
                     <StackPanel DockPanel.Dock="Right" Orientation="Horizontal">
                         <Button Content="−" Width="37" AutomationProperties.Name="Decrease duration by one minute" Click="MinusClick"/>
-                        <TextBox x:Name="Minutes" Text="60" MinWidth="64" MinHeight="36" Margin="4,0" Padding="3"
+                        <TextBox x:Name="Minutes" MinWidth="64" MinHeight="36" Margin="4,0" Padding="3"
                                  VerticalContentAlignment="Center" HorizontalContentAlignment="Center"
                                  FontFamily="./Assets/Fonts/#JetBrains Mono, Cascadia Mono, Consolas" FontSize="15"
                                  Background="#141922" Foreground="#F5F6F8" CaretBrush="White"

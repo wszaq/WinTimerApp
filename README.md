@@ -46,9 +46,10 @@ Save your work before the countdown ends. At zero, the app requests a Windows sh
 
 ## Layout
 
-- `Program.cs`: starts the app. It gives the window the shutdown action.
+- `Program.cs`: starts the app. It gives the timer the shutdown action.
+- `ShutdownTimer.cs`: the rules of a countdown, from the chosen duration to the shutdown request.
 - `MainWindow.xaml` and `MainWindow.xaml.cs`: the window and its display.
-- `TimerEngine.cs` and `TimerState.cs`: the countdown and its states.
+- `TimerEngine.cs` and `TimerState.cs`: the elapsed time and the timer states.
 - `TrayController.cs`: the tray icon and its menu.
 - `WindowsTimerApp.csproj`: the app project.
 - `tests/`: automated tests. The test project is `tests/Timer.Tests.csproj`.
