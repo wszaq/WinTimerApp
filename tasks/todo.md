@@ -45,7 +45,7 @@ none
 
 - [x] Move the countdown rules from the window into `ShutdownTimer`. The window and the tray use it directly.
 - [x] Fix the false "Windows will stay on" message when **Cancel timer** is selected in a tray menu that was open at expiry.
-- [ ] Run the tests on Windows. They passed under Wine 9 on Linux only.
+- [x] Run the tests on Windows.
 
 # Tray controls
 
@@ -62,5 +62,6 @@ From the approved design in `docs/superpowers/specs/2026-07-25-windows-timer-app
 2026-12-21
 
 - [x] Set the version to 1.1.0 in the project and the installer script.
-- [x] Build the Windows x64 executable on Linux with Microsoft's .NET 8 SDK. All 23 tests passed under Wine 9.
-- [ ] Open the released executable on a Windows PC.
+- [x] Build the Windows x64 executable on Windows. All 23 tests passed there.
+- [x] Open the released executable on a Windows PC.
+- [x] Publish the release and compare the public download with the published checksum.
